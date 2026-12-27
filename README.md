@@ -61,9 +61,6 @@ Las tarjetas se mueven con el dedo, y la app se puede instalar:
 - Los permisos se comprueban en la base de datos, no sólo en la pantalla.
 - Las fotos y los archivos son privados: sólo los abren los miembros del área.
 
-> Este repositorio guarda la app ya compilada. Se reemplaza en cada publicación, así que
-> lo que se edite aquí a mano se pierde.
-
 <br>
 
 <div align="center">
